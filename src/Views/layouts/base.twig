@@ -120,12 +120,14 @@
     ================================================== -->
 		<!-- Placed at the end of the document so the pages load faster -->
 
+		{% if tool_name == null %}
 		{% if user.css == null %}
 		{% if active_theme %}
 		<style>
 			{{ active_theme.css|raw }}
 		</style>
 		{% endif %}
+		{%endif %}
 		{%endif %}
 	</body>
 </html>
